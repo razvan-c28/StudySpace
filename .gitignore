@@ -1,0 +1,10 @@
+bin/
+obj/
+TestResults/
+coverage-report/
+traces/
+*.user
+.vs/
+.vscode/
+*.suo
+INSTRUCTIUNI_ANTIGRAVITY.md

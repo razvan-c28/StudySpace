@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/StudySpace.Core/StudySpace.Core.csproj" />
+  <Project Path="src/StudySpace.Web/StudySpace.Web.csproj" />
+  <Project Path="tests/StudySpace.UnitTests/StudySpace.UnitTests.csproj" />
+  <Project Path="tests/StudySpace.IntegrationTests/StudySpace.IntegrationTests.csproj" />
+  <Project Path="tests/StudySpace.E2ETests/StudySpace.E2ETests.csproj" />
+</Solution>
